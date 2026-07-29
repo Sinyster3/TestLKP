@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grafologi Course</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero" id="hero">
+
+    <div class="hero-left">
+
+        <span class="badge">
+            COMPREHENSIVE COURSE
+        </span>
+
+        <h1>
+            Kuasai Ilmu Grafologi
+            <br>
+            Bersama Profesional
+        </h1>
+
+        <h2>
+            Raih Sertifikasi Internasional
+            <span>Certified Handwriting Analyst (CHA)</span>
+        </h2>
+
+        <p>
+            Pelajari grafologi secara profesional untuk memahami 
+            manusia lebih mendalam dan perkuat profesi Anda 
+            dengan sertifikasi internasional Certified 
+            Handwriting Analyst (CHA).
+        </p>
+
+        
+        <div class="buttons">
+            <a href="#" class="btn-primary" id="registerBtn">
+                Daftar Sekarang
+            </a>
+            <a href="#" class="btn-outline" id="curriculumBtn">
+                Lihat Kurikulum
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="card">
+
+            <h3>Program Benefit</h3>
+
+            <ul>
+
+                <li>✔ Sertifikasi CHA</li>
+                <li>✔ Belajar dari Mentor Berpengalaman</li>
+                <li>✔ Akses Materi Selamanya</li>
+                <li>✔ Studi Kasus Nyata</li>
+                <li>✔ Komunitas Alumni</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+
+// =======================
+// Fade In Animation
+// =======================
+
+window.addEventListener("load", () => {
+
+    document.querySelector(".hero-left").classList.add("show");
+
+    setTimeout(() => {
+
+        document.querySelector(".hero-right").classList.add("show");
+
+    },300);
+
+});
+
+
+// =======================
+// Button Register
+// =======================
+
+const registerBtn = document.getElementById("registerBtn");
+
+registerBtn.addEventListener("click", function(e){
+
+    e.preventDefault();
+
+    alert("Terima kasih telah tertarik dengan Comprehensive Course.\n\nSilakan lanjutkan ke halaman pendaftaran.");
+
+});
+
+
+// =======================
+// Hover Effect
+// =======================
+
+registerBtn.addEventListener("mouseenter", function(){
+
+    registerBtn.classList.add("hover");
+
+});
+
+registerBtn.addEventListener("mouseleave", function(){
+
+    registerBtn.classList.remove("hover");
+
+});
+
+// =======================
+// Smooth Scroll
+// =======================
+
+document.getElementById("curriculumBtn").addEventListener("click",function(e){
+    e.preventDefault();
+
+    window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior:"smooth"
+    });
+
+});
+
+</script>
+</body>
+</html>
